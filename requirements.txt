@@ -5,4 +5,6 @@ beautifulsoup4>=4.9           # Для парсинга HTML
 requests                      # Для User-Agent или других запросов
 setuptools                    # Для совместимости с Python 3.12+
 waitress
-python-telegram-bot>=20.0 # Добавляем библиотеку для Telegram
+python-telegram-bot>=20.0     # Добавляем библиотеку для Telegram
+gspread                       # для Google Sheets
+google-auth                   # для авторизации в Google
