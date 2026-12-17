@@ -65,7 +65,7 @@
 
 3.  **Установить зависимости:**
     ```bash
-    pip install Flask undetected-chromedriver selenium python-telegram-bot==21.0.1 requests waitress urllib3
+    pip install Flask undetected-chromedriver selenium python-telegram-bot==21.0.1 requests waitress urllib3 gspread google-auth
     ```
     *Примечание: Используется `python-telegram-bot` версии 21.0.1. Если у вас другая версия, код может потребовать адаптации.*
 
